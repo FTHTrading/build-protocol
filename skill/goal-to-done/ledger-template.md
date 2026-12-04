@@ -63,7 +63,7 @@ Status values: TODO · IN-PROGRESS · DONE (needs proof) · REOPENED · BLOCKED 
 |---|---|---|---|
 | | | | CONFIRMED / ASSUMED |
 
-## 7. Gate B: merge and deploy approval
+## 7. Gate B: push, merge and deploy approval
 
 - **Status:** PENDING
 - **Live handshake:** [ ] `pwsh .protocol/launch.ps1` → READY (or N/A: no service)
